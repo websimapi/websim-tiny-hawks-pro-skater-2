@@ -3,13 +3,20 @@
 <head>
   <title>Tiny Hawks Pro Skater</title>
   <style>
-    body { margin: 0; overflow: hidden; background-color: #f0f0f0; }
+    body { margin: 0; overflow: hidden; background-color: #f0f0f0; font-family: sans-serif; }
     canvas { display: block; }
-    #joystick-left { position: absolute; bottom: 20px; left: 20px; width: 100px; height: 100px; }
-    #joystick-right { position: absolute; bottom: 20px; right: 20px; width: 100px; height: 100px; }
+    #joystick-left { position: absolute; bottom: 20px; left: 20px; width: 100px; height: 100px; opacity: 0.7; }
+    #joystick-right { position: absolute; bottom: 20px; right: 20px; width: 100px; height: 100px; opacity: 0.7;}
+    #instructions { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,0.5); color: white; padding: 10px; border-radius: 5px; font-size: 0.8em; z-index: 10;}
   </style>
 </head>
 <body>
+  <div id="instructions">
+      <b>Controls:</b><br>
+      WASD/Arrows or Left Stick: Move<br>
+      Space or Tap Right Stick Area/Click: Jump<br>
+      Mouse Drag or Right Stick: Tricks (visual only)<br>
+  </div>
   <canvas id="gameCanvas"></canvas>
   <div id="joystick-left"></div>
   <div id="joystick-right"></div>
@@ -19,7 +26,8 @@
       "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
         "nipplejs": "https://cdn.jsdelivr.net/npm/nipplejs@0.10.1/dist/nipplejs.js",
-        "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.mjs"
+        "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.mjs",
+        "cannon-es-debugger": "https://cdn.jsdelivr.net/npm/cannon-es-debugger@1.0.0/dist/cannon-es-debugger.mjs"
       }
     }
   </script>
