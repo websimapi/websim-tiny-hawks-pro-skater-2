@@ -3,18 +3,17 @@
 <head>
   <title>Tiny Hawks Pro Skater</title>
   <style>
-    body { margin: 0; overflow: hidden; background-color: #f0f0f0; font-family: sans-serif; }
+    body { margin: 0; overflow: hidden; background-color: #f0f0f0; }
     canvas { display: block; }
-    #joystick-left { position: absolute; bottom: 20px; left: 20px; width: 100px; height: 100px; opacity: 0.7; }
-    #joystick-right { position: absolute; bottom: 20px; right: 20px; width: 100px; height: 100px; opacity: 0.7;}
-    #instructions { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,0.5); color: white; padding: 10px; border-radius: 5px; font-size: 0.8em; z-index: 10;}
+    #joystick-left { position: absolute; bottom: 20px; left: 20px; width: 100px; height: 100px; }
+    #joystick-right { position: absolute; bottom: 20px; right: 20px; width: 100px; height: 100px; }
   </style>
 </head>
 <body>
   <div id="instructions">
       <b>Controls:</b><br>
       WASD/Arrows or Left Stick: Move<br>
-      Space or Tap Right Stick Area/Click: Jump<br>
+      Space or Tap Right Stick Area: Jump<br>
       Mouse Drag or Right Stick: Tricks (visual only)<br>
   </div>
   <canvas id="gameCanvas"></canvas>
@@ -35,4 +34,3 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
-
